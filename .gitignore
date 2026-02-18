@@ -3,3 +3,4 @@ newfile.txt*
 *.tfstate
 *.tfstate.backup
 *.crash.log
+*.txt
