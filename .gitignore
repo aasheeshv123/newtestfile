@@ -1,0 +1,5 @@
+newfile.txt*
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.crash.log
